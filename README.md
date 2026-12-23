@@ -281,8 +281,8 @@ See [`ROUND3_MANUAL_QA.md`](ROUND3_MANUAL_QA.md) for the step-by-step manual QA 
 
 | Member | Role | Responsibility |
 |:--|:--|:--|
-| **SK Ashadul Islam** | Engineering | Architecture, React UI, Gemini & Netlify Functions integration, Assumption Firewall, Client Review & Workspace systems, automated tests |
-| **Zoya Asif** | Presentation & Demo | Product walkthrough, pitch, judge-facing explanation, demo preparation |
+| **Zoya Asif** | Engineering | Architecture, React UI, Gemini & Netlify Functions integration, Assumption Firewall, Client Review & Workspace systems, automated tests |
+| **Sk Ashadul Islam** | Presentation & Demo | Product walkthrough, pitch, judge-facing explanation, demo preparation |
 
 <div align="center">
 
